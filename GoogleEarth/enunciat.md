@@ -48,7 +48,7 @@ Al final de l’activitat haurem practicat la cerca de llocs concrets, la creaci
    - Utilitza com a màxim 20 punts per delimitar cada element, intenta distribuir-los de manera que el recorregut sigui el més fidel possible.
 2. Escriu una descripció breu.
 3. Personalitza cada línia amb un el color i gruix diferents segons les característiques de l’element.
-4. Afegeix al document de text la imatge del mapa que has utilitzat com a referència per dibuixar els elements, s’hi ha de veure els recorreguts dels elements recreats.
+4. Afegeix al document de text la imatge del mapa que has utilitzat com a referència per dibuixar cada element, s’hi ha de veure els recorreguts dels elements recreats.
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Per exemple, en aquest mapa es pot veure el recorregut del riu Po i la seva conca, al nord d'Itàlia:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/xbaubes/AplicacionsInformatiques/refs/heads/main/GoogleEarth/riu-po-italia.jpg" alt="Conca del riu Po" width="680"></p>
